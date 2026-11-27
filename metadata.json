@@ -1,0 +1,6 @@
+{
+  "name": "Dipayan Magic Cards",
+  "description": "Multiplayer 202-card digital tabletop card game with Solo and Team modes, draw stacking, MAGIC calls, 8-digit UID friend invites, and live voice chat.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
