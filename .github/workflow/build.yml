@@ -1,0 +1,4 @@
+bun add @capacitor/core @capacitor/cli @capacitor/android
+bunx cap init "Dipayan Magic Cards" "com.dipayan.magiccards" --web-dir=dist
+bun run build
+bunx cap add android
