@@ -29,6 +29,8 @@ jobs:
         run: |
           bun install
           bun run build
+      - name: Install required packages
+        run: bun add @capacitor/core @capacitor/cli @capacitor/android
 
       - name: Sync Capacitor
         run: bunx cap sync android
